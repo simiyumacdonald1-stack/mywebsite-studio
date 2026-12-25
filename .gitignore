@@ -1,0 +1,5 @@
+# Local artifacts & secrets (never commit live keys!)
+.env
+data/store.json
+node_modules/
+.DS_Store

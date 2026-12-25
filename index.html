@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyWebsite Studio — Modern Web Development, UI Design & Digital Storefront</title>
+  <meta name="description" content="MyWebsite Studio designs, engineers, and sells production-ready websites, UI kits, e-commerce storefronts, and custom software solutions built for live growth.">
+  <meta name="keywords" content="web development, UI design, website templates, e-commerce storefront, digital agency, SaaS design, technology solutions">
+  <meta property="og:title" content="MyWebsite Studio — Web Engineering, Design & Ready-to-Launch Products">
+  <meta property="og:description" content="Launch faster with custom engineering or buy ready-to-deploy digital products, UI systems, and storefronts.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/hero-studio.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Launch Offer Bar -->
+  <div class="announcement">
+    New Release: 2026 Commercial Template Bundle is live. Use code <strong>LAUNCH20</strong> for 20% off your first order.
+    <a href="#store">Browse Store</a>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="MyWebsite Studio Home">
+        <span class="brand-mark">M</span>
+        <span>MyWebsite<span style="color: var(--accent);">.</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#store">Store</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#gallery">Lookbook</a>
+        <a href="#estimator">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <label for="currencySelect" class="sr-only">Select Currency</label>
+        <select id="currencySelect" class="currency-select" aria-label="Currency">
+          <option value="USD">USD $</option>
+          <option value="KES">KES KSh</option>
+          <option value="EUR">EUR €</option>
+        </select>
+
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Toggle Dark/Light Theme">
+          <svg id="themeIconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg id="themeIconMoon" style="display:none;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+
+        <button class="cart-btn" id="openCartBtn" type="button" aria-label="Open Shopping Cart">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span>Cart</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+
+        <button class="icon-btn mobile-toggle" id="mobileMenuBtn" type="button" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation">
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#services">Services</a>
+    <a href="#store">Digital Store</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#gallery">Studio Lookbook</a>
+    <a href="#estimator">Project Estimator</a>
+    <a href="#team">Our Team</a>
+    <a href="#contact">Contact</a>
+    <div style="margin-top: 16px;">
+      <label for="mobileCurrencySelect" style="font-size: 0.85rem; font-weight: 600; display:block; margin-bottom:6px;">Display Currency</label>
+      <select id="mobileCurrencySelect" class="currency-select" style="width:100%; height:44px;">
+        <option value="USD">USD ($) — US Dollar</option>
+        <option value="KES">KES (KSh) — Kenyan Shilling</option>
+        <option value="EUR">EUR (€) — Euro</option>
+      </select>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <img src="assets/images/hero-studio.jpg" alt="Sunlit MyWebsite Studio modern design and engineering workspace" class="hero-bg" fetchpriority="high">
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Digital products built to launch and sell.</h1>
+          <p>We engineer fast, visually striking websites, modular UI systems, and complete e-commerce storefronts—available as custom builds or instant-download commercial packages.</p>
+          <div class="hero-cta-group">
+            <a href="#store" class="btn btn--primary btn--lg">Explore Store &amp; Kits</a>
+            <a href="#estimator" class="btn hero-btn-secondary btn--lg">Estimate Custom Build</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="hero-metric">
+              <strong>140+</strong>
+              <span>Live launches shipped</span>
+            </div>
+            <div class="hero-metric">
+              <strong>4.9 / 5</strong>
+              <span>Verified client rating</span>
+            </div>
+            <div class="hero-metric">
+              <strong>99.98%</strong>
+              <span>Managed cloud uptime</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-collage" aria-label="Featured Studio Snapshots">
+          <div class="collage-shot collage-shot--tall" data-lightbox-src="assets/images/portfolio-fintech.jpg" data-lightbox-title="Apex Bank Web &amp; Mobile Platform" data-lightbox-caption="Custom Fintech UI System &amp; Responsive Dashboard">
+            <img src="assets/images/portfolio-fintech.jpg" alt="Apex Bank modern fintech web application displayed on desktop monitor and smartphone">
+            <div class="collage-caption">
+              <span><strong>Apex Fintech Suite</strong> — Case Study</span>
+              <span class="mono">2026</span>
+            </div>
+          </div>
+          <div class="collage-shot" data-lightbox-src="assets/images/service-uidesign.jpg" data-lightbox-title="UI/UX Design Craft" data-lightbox-caption="Wireframing, typography tokens, and color systems">
+            <img src="assets/images/service-uidesign.jpg" alt="UI designer tablet with wireframes and color swatches">
+            <div class="collage-caption"><span>Design Craft</span></div>
+          </div>
+          <div class="collage-shot" data-lightbox-src="assets/images/service-webdev.jpg" data-lightbox-title="Full-Stack Engineering" data-lightbox-caption="Clean source code and live responsive previews">
+            <img src="assets/images/service-webdev.jpg" alt="Laptop displaying code editor beside live website preview">
+            <div class="collage-caption"><span>Clean Code</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <div class="trust-bar">
+      <div class="container trust-inner">
+        <span class="trust-label">Trusted by teams at</span>
+        <div class="trust-logos">
+          <span class="trust-logo">APEXBANK</span>
+          <span class="trust-logo">KILIMANI&amp;CO</span>
+          <span class="trust-logo">SAVANNATRAVEL</span>
+          <span class="trust-logo">NORTHLINE</span>
+          <span class="trust-logo">SOLARIS HEALTH</span>
+          <span class="trust-logo">BREWHOUSE</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABOUT US -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-gallery">
+          <div class="about-img about-img--main" data-lightbox-src="assets/images/about-team.jpg" data-lightbox-title="Studio Sprint Review" data-lightbox-caption="Designers and engineers collaborating on wireframes and product direction">
+            <img src="assets/images/about-team.jpg" alt="MyWebsite Studio creative team collaborating around a sunlit glass table" loading="lazy">
+          </div>
+          <div class="about-img about-img--sub" data-lightbox-src="assets/images/gallery-studio-1.jpg" data-lightbox-title="Nairobi Creative Workspace" data-lightbox-caption="Daylight studio floor engineered for focused product sprints">
+            <img src="assets/images/gallery-studio-1.jpg" alt="Bright modern studio office conference space" loading="lazy">
+          </div>
+          <div class="about-img about-img--sub" data-lightbox-src="assets/images/gallery-lounge.jpg" data-lightbox-title="Client Briefing Lounge" data-lightbox-caption="Where strategy, content direction, and launch reviews happen">
+            <img src="assets/images/gallery-lounge.jpg" alt="Sunlit modern agency lounge with wood and greenery" loading="lazy">
+          </div>
+        </div>
+
+        <div>
+          <span class="eyebrow">About MyWebsite Studio</span>
+          <h2 style="font-size: clamp(2rem, 3.5vw, 2.75rem); margin-bottom: 18px;">Built by engineers who obsess over every pixel and conversion.</h2>
+          <p style="color: var(--ink-muted); font-size: 1.05rem; margin-bottom: 16px;">
+            What began as a simple web starter kit is now a full-service digital studio and storefront. We partner with founders, retailers, and enterprises to ship fast, responsive, revenue-ready web platforms—without bloated agencies or slow handoffs.
+          </p>
+          <p style="color: var(--ink-muted);">
+            Every custom build and digital template includes clean semantic code, SEO markup, responsive breakpoints, payment-ready checkout flows, and straightforward deployment documentation so your team owns the product from day one.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar">
+              <h3>Production Source Code</h3>
+              <p>Zero lock-in. Semantic HTML, modular CSS, clean JS, and documented Node APIs.</p>
+            </div>
+            <div class="pillar">
+              <h3>Photography-First UI</h3>
+              <p>Editorial art direction and crisp responsive media that immediately earn buyer trust.</p>
+            </div>
+            <div class="pillar">
+              <h3>Payments &amp; Go-Live Ready</h3>
+              <p>Cart, promo codes, invoices, and pre-wired hooks for Stripe, Paystack, and M-Pesa.</p>
+            </div>
+            <div class="pillar">
+              <h3>Global Speed &amp; SEO</h3>
+              <p>Lazy-loaded images, Open Graph tags, sitemap.xml, and accessible keyboard support.</p>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <a href="#portfolio" class="btn btn--dark">View Case Studies</a>
+            <a href="#team" class="btn btn--outline">Meet the Team</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE SERVICES -->
+    <section class="section section--subtle" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Our Services</span>
+          <h2>End-to-end execution from wireframe to live revenue</h2>
+          <p>Choose a dedicated engineering team for your next product or combine design, full-stack development, and cloud infrastructure under one roof.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-card-media">
+              <img src="assets/images/service-webdev.jpg" alt="Laptop showing web development code and responsive website preview" loading="lazy">
+            </div>
+            <div class="service-card-body">
+              <span class="service-index">01 / ENGINEERING</span>
+              <h3>Web Development</h3>
+              <p>Fast, responsive websites, web apps, and e-commerce storefronts engineered for conversions, uptime, and easy scaling.</p>
+              <ul class="service-list">
+                <li>Responsive HTML/CSS/JS, React &amp; Node APIs</li>
+                <li>Checkout, M-Pesa, Stripe &amp; Paystack hooks</li>
+                <li>Admin dashboards, analytics &amp; SEO schema</li>
+              </ul>
+              <div class="service-card-footer">
+                <div class="service-price">
+                  <span data-price-usd="1450">$1,450</span>
+                  <small>Starting package</small>
+                </div>
+                <button class="btn btn--outline btn--sm" data-request-service="Web Development">Book Service</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card-media">
+              <img src="assets/images/service-uidesign.jpg" alt="UI designer tablet with wireframe sketches and color swatch cards" loading="lazy">
+            </div>
+            <div class="service-card-body">
+              <span class="service-index">02 / PRODUCT DESIGN</span>
+              <h3>UI &amp; UX Design</h3>
+              <p>Distinctive visual identities, interactive prototypes, and reusable component libraries crafted for effortless usability.</p>
+              <ul class="service-list">
+                <li>Complete Figma design systems &amp; tokens</li>
+                <li>Mobile-first user flows &amp; micro-interactions</li>
+                <li>Art direction &amp; commercial photography curation</li>
+              </ul>
+              <div class="service-card-footer">
+                <div class="service-price">
+                  <span data-price-usd="980">$980</span>
+                  <small>Starting package</small>
+                </div>
+                <button class="btn btn--outline btn--sm" data-request-service="UI Design">Book Service</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card-media">
+              <img src="assets/images/service-tech.jpg" alt="Modern cloud engineering workstation overlooking glass server room" loading="lazy">
+            </div>
+            <div class="service-card-body">
+              <span class="service-index">03 / INFRASTRUCTURE</span>
+              <h3>Technology Solutions</h3>
+              <p>Reliable cloud deployment, API integrations, workflow automation, and ongoing performance engineering for growing teams.</p>
+              <ul class="service-list">
+                <li>Cloud hosting, SSL, CDN &amp; CI/CD setup</li>
+                <li>CRM, inventory, WhatsApp &amp; email automation</li>
+                <li>Security audits &amp; monthly SLA maintenance</li>
+              </ul>
+              <div class="service-card-footer">
+                <div class="service-price">
+                  <span data-price-usd="1200">$1,200</span>
+                  <small>Starting package</small>
+                </div>
+                <button class="btn btn--outline btn--sm" data-request-service="Technology Solutions">Book Service</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIGITAL STORE / SELL LIVE PRODUCTS -->
+    <section class="section" id="store">
+      <div class="container">
+        <div class="section-top-row">
+          <div class="section-header section-header--left">
+            <span class="eyebrow">Digital Storefront</span>
+            <h2>Ready-to-launch websites, kits &amp; packages</h2>
+            <p>Buy once, customize in minutes, and deploy live. Use promo code <strong class="mono">LAUNCH20</strong> at checkout for 20% off.</p>
+          </div>
+          <button class="btn btn--outline" id="viewCartInlineBtn" type="button">View Cart (<span id="cartCountInline">0</span>)</button>
+        </div>
+
+        <div class="toolbar">
+          <div class="filter-group" id="storeFilters" role="tablist" aria-label="Filter Store Products">
+            <button class="filter-pill active" data-filter="all" type="button">All Items</button>
+            <button class="filter-pill" data-filter="Templates" type="button">Templates</button>
+            <button class="filter-pill" data-filter="UI Kits" type="button">UI Kits</button>
+            <button class="filter-pill" data-filter="E-Commerce" type="button">E-Commerce</button>
+            <button class="filter-pill" data-filter="Services" type="button">Turnkey Builds</button>
+          </div>
+          <div class="search-box">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="storeSearch" placeholder="Search templates, kits, packages..." aria-label="Search store products">
+          </div>
+        </div>
+
+        <div class="store-grid" id="storeGrid">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO / CASE STUDIES -->
+    <section class="section section--subtle" id="portfolio">
+      <div class="container">
+        <div class="section-top-row">
+          <div class="section-header section-header--left">
+            <span class="eyebrow">Selected Work</span>
+            <h2>Client launches &amp; live case studies</h2>
+            <p>Click any project to inspect deliverables, tech stack, business impact, and full-size showcase imagery.</p>
+          </div>
+          <div class="filter-group" id="portfolioFilters" role="tablist" aria-label="Filter Portfolio">
+            <button class="filter-pill active" data-filter="all" type="button">All</button>
+            <button class="filter-pill" data-filter="Web Dev" type="button">Web Dev</button>
+            <button class="filter-pill" data-filter="UI Design" type="button">UI Design</button>
+            <button class="filter-pill" data-filter="E-Commerce" type="button">E-Commerce</button>
+            <button class="filter-pill" data-filter="SaaS" type="button">SaaS</button>
+          </div>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- RICH PHOTO LOOKBOOK / GALLERY -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Studio Lookbook</span>
+          <h2>Behind the scenes &amp; visual archive</h2>
+          <p>A curated look inside our design desk, engineering sessions, hardware setups, and architectural client launches. Click any photo to open full screen.</p>
+        </div>
+
+        <div class="masonry-gallery" id="lookbookGrid">
+          <!-- 12 crisp photos populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE PROJECT ESTIMATOR -->
+    <section class="section section--surface" id="estimator">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Instant Estimator</span>
+          <h2>Price your custom build in seconds</h2>
+          <p>Adjust scope, pages, features, and turnaround to generate a transparent investment estimate and send it straight to our engineering desk.</p>
+        </div>
+
+        <div class="estimator-grid">
+          <div class="estimator-panel">
+            <div class="est-group">
+              <div class="est-label"><span>1. Project Type</span></div>
+              <div class="est-options" id="estType">
+                <button class="est-opt active" type="button" data-value="website" data-price="950" data-weeks="2">
+                  <strong>Marketing Website</strong>
+                  <span>From $950</span>
+                </button>
+                <button class="est-opt" type="button" data-value="ecommerce" data-price="1850" data-weeks="4">
+                  <strong>E-Commerce Store</strong>
+                  <span>From $1,850</span>
+                </button>
+                <button class="est-opt" type="button" data-value="webapp" data-price="2900" data-weeks="6">
+                  <strong>Custom Web App / SaaS</strong>
+                  <span>From $2,900</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="est-group">
+              <div class="est-label">
+                <span>2. Number of Pages / Screens</span>
+                <span class="mono" id="estPagesVal">5 pages</span>
+              </div>
+              <input type="range" class="est-slider" id="estPages" min="1" max="20" value="5" aria-label="Number of pages">
+            </div>
+
+            <div class="est-group">
+              <div class="est-label"><span>3. Add-On Ingredients</span></div>
+              <div class="est-options est-options--2" id="estAddons">
+                <button class="est-opt" type="button" data-addon="Payments (Stripe/M-Pesa)" data-price="420" data-weeks="1">
+                  <strong>Live Payments Integration</strong>
+                  <span>+$420</span>
+                </button>
+                <button class="est-opt" type="button" data-addon="CMS &amp; Admin Portal" data-price="550" data-weeks="1">
+                  <strong>CMS &amp; Admin Dashboard</strong>
+                  <span>+$550</span>
+                </button>
+                <button class="est-opt" type="button" data-addon="Brand &amp; Photo Pack" data-price="380" data-weeks="1">
+                  <strong>Custom UI Kit &amp; Photo Pack</strong>
+                  <span>+$380</span>
+                </button>
+                <button class="est-opt" type="button" data-addon="SEO &amp; Analytics Setup" data-price="240" data-weeks="0">
+                  <strong>SEO Schema &amp; Speed Audit</strong>
+                  <span>+$240</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="est-group">
+              <div class="est-label"><span>4. Delivery Pace</span></div>
+              <div class="est-options est-options--2" id="estPace">
+                <button class="est-opt active" type="button" data-pace="standard" data-mult="1">
+                  <strong>Standard Schedule</strong>
+                  <span>1.0× base rate</span>
+                </button>
+                <button class="est-opt" type="button" data-pace="rush" data-mult="1.3">
+                  <strong>Priority Express Launch</strong>
+                  <span>1.3× (40% faster)</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="estimator-summary">
+            <span class="est-total-label">Estimated Investment</span>
+            <div class="est-total-price" id="estTotal">$1,550</div>
+            <div class="est-timeline" id="estTimeline">Est. 3 weeks to launch</div>
+            <div class="est-breakdown" id="estBreakdown"></div>
+            <button class="btn btn--primary btn--block btn--lg" id="sendEstimateBtn" type="button">Request This Quote</button>
+            <p style="font-size: 0.78rem; color: var(--ink-subtle); text-align: center; margin-top: 12px;">No obligation. Includes source code ownership &amp; 30-day launch support.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section class="section section--subtle" id="team">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Leadership &amp; Craft</span>
+          <h2>The people shipping your project</h2>
+          <p>A tight senior team of engineers, designers, and cloud architects working directly with you from discovery to live launch.</p>
+        </div>
+
+        <div class="team-grid" id="teamGrid">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Client Stories</span>
+          <h2>Loved by founders shipping real revenue</h2>
+        </div>
+
+        <div class="testimonial-stage" id="testimonialStage">
+          <p class="testimonial-quote" id="testimonialQuote"></p>
+          <div class="testimonial-author">
+            <img id="testimonialAvatar" src="assets/images/team-2.jpg" alt="Client portrait" loading="lazy">
+            <div class="testimonial-author-info">
+              <strong id="testimonialName"></strong>
+              <span id="testimonialRole"></span>
+            </div>
+          </div>
+
+          <div class="testimonial-controls">
+            <button class="icon-btn" id="prevTestimonial" type="button" aria-label="Previous testimonial">←</button>
+            <div class="dot-row" id="testimonialDots"></div>
+            <button class="icon-btn" id="nextTestimonial" type="button" aria-label="Next testimonial">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--subtle" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">FAQ</span>
+          <h2>Straight answers before you buy</h2>
+        </div>
+        <div class="faq-list" id="faqList">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Contact Us</span>
+          <h2>Let’s build something worth launching</h2>
+          <p>Send a project brief, request a live demo, or ask about enterprise licensing. Every inquiry is saved to our desk and receives a ticket ID instantly.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div>
+            <div class="contact-photo-card">
+              <img src="assets/images/portfolio-architecture.jpg" alt="Modern sunlit MyWebsite Studio office lobby and meeting room" loading="lazy">
+            </div>
+
+            <div class="contact-details">
+              <div class="contact-detail">
+                <div>
+                  <strong>Email Desk</strong>
+                  <span>hello@mywebsitestudio.com</span>
+                </div>
+              </div>
+              <div class="contact-detail">
+                <div>
+                  <strong>Studio Location</strong>
+                  <span>Westlands Commercial District, Nairobi &amp; Remote Worldwide</span>
+                </div>
+              </div>
+              <div class="contact-detail">
+                <div>
+                  <strong>Support Hours</strong>
+                  <span>Mon – Sat, 8:00 AM – 7:00 PM EAT (avg reply &lt; 2 hrs)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="form-card" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="cName">Full Name *</label>
+                <input id="cName" name="name" type="text" placeholder="e.g. Amina Ochieng" required>
+                <span class="field-error">Please enter your name.</span>
+              </div>
+              <div class="field">
+                <label for="cEmail">Email Address *</label>
+                <input id="cEmail" name="email" type="email" placeholder="you@company.com" required>
+                <span class="field-error">Please enter a valid email address.</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="cService">Interest / Service</label>
+                <select id="cService" name="service">
+                  <option value="Web Development">Web Development</option>
+                  <option value="UI Design">UI &amp; UX Design</option>
+                  <option value="Technology Solutions">Technology Solutions</option>
+                  <option value="Store Template License">Store Template / Licensing</option>
+                  <option value="Custom Quote">Custom Estimated Build</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="cBudget">Target Budget</label>
+                <select id="cBudget" name="budget">
+                  <option value="Under $500">Under $500</option>
+                  <option value="$500 – $1,500">$500 – $1,500</option>
+                  <option value="$1,500 – $5,000" selected>$1,500 – $5,000</option>
+                  <option value="$5,000+">$5,000+</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="cMessage">Project Details *</label>
+              <textarea id="cMessage" name="message" placeholder="Tell us about your goals, timeline, and links if any..." required></textarea>
+              <span class="field-error">Please tell us a little about your project.</span>
+            </div>
+
+            <button class="btn btn--primary btn--lg btn--block" type="submit" id="contactSubmitBtn">Send Project Brief</button>
+            <div id="contactSuccess" style="display:none; margin-top:16px; padding:14px 16px; border-radius:8px; background:var(--success-soft); color:var(--success); font-size:0.9rem; font-weight:600;"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter-band">
+      <div class="container newsletter-inner">
+        <div class="newsletter-copy">
+          <h2>Get new templates &amp; launch drops first</h2>
+          <p>Monthly release notes, fresh UI components, and subscriber-only discounts. Zero spam, unsubscribe anytime.</p>
+        </div>
+        <form class="newsletter-form" id="newsletterForm" novalidate>
+          <input type="email" id="newsletterEmail" placeholder="Enter your email address" aria-label="Email for newsletter" required>
+          <button type="submit" class="btn btn--primary btn--lg">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand">
+            <span class="brand-mark">M</span>
+            <span>MyWebsite<span style="color: #3b82f6;">.</span></span>
+          </a>
+          <p>Production-ready web engineering, editorial UI design, and ready-to-sell digital storefronts built for ambitious businesses worldwide.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About Studio</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#gallery">Studio Lookbook</a></li>
+            <li><a href="#team">Our Team</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Products &amp; Services</h4>
+          <ul>
+            <li><a href="#services">Web Development</a></li>
+            <li><a href="#services">UI &amp; UX Design</a></li>
+            <li><a href="#store">Digital Store</a></li>
+            <li><a href="#estimator">Project Estimator</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#faq">FAQ &amp; Licensing</a></li>
+            <li><a href="#contact">Contact Desk</a></li>
+            <li><a href="sitemap.xml">Sitemap</a></li>
+            <li><button type="button" class="admin-trigger" id="openAdminBtn">Owner Console ↗</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 MyWebsite Studio. All rights reserved.</span>
+        <div class="footer-links">
+          <span>Promo Code: <strong class="mono" style="color:#93c5fd;">LAUNCH20</strong></span>
+          <span>Payments Ready: Stripe · Paystack · M-Pesa</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- OVERLAY BACKDROP -->
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- SHOPPING CART DRAWER -->
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Cart" aria-hidden="true">
+    <div class="drawer-head">
+      <h3 style="font-size:1.2rem;">Your Cart (<span id="drawerCartCount">0</span>)</h3>
+      <button class="icon-btn" id="closeCartBtn" type="button" aria-label="Close Cart">✕</button>
+    </div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-foot">
+      <div class="promo-row">
+        <input type="text" id="promoInput" placeholder="Promo code (LAUNCH20)" aria-label="Promo code">
+        <button class="btn btn--outline btn--sm" id="applyPromoBtn" type="button">Apply</button>
+      </div>
+      <div id="promoStatus" style="font-size:0.78rem; margin-bottom:10px; display:none;"></div>
+      <div class="cart-summary-row"><span>Subtotal</span><span class="mono" id="cartSubtotal">$0.00</span></div>
+      <div class="cart-summary-row" id="cartDiscountRow" style="display:none; color:var(--success);"><span>Discount</span><span class="mono" id="cartDiscount">-$0.00</span></div>
+      <div class="cart-summary-row total"><span>Total</span><span class="mono" id="cartTotal">$0.00</span></div>
+      <button class="btn btn--primary btn--block btn--lg" id="openCheckoutBtn" type="button">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- PRODUCT DETAIL MODAL -->
+  <div class="modal" id="productModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close-modal="productModal" aria-label="Close">×</button>
+      <img id="pmImage" class="modal-hero-img" src="" alt="">
+      <div class="modal-content">
+        <span class="eyebrow" id="pmCategory"></span>
+        <h2 id="pmTitle" style="font-size:1.75rem; margin-bottom:10px;"></h2>
+        <p id="pmDesc" style="color:var(--ink-muted);"></p>
+        <div class="chip-row" id="pmFeatures"></div>
+
+        <label style="font-size:0.85rem; font-weight:700; display:block;">Select License Tier</label>
+        <div class="tier-grid" id="pmTiers"></div>
+
+        <div style="display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
+          <button class="btn btn--primary btn--lg" id="pmAddToCartBtn" type="button">Add to Cart</button>
+          <a href="#contact" class="btn btn--outline btn--lg" data-close-modal="productModal">Ask Pre-Sale Question</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CASE STUDY MODAL -->
+  <div class="modal" id="portfolioModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="pfTitle">
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close-modal="portfolioModal" aria-label="Close">×</button>
+      <img id="pfImage" class="modal-hero-img" src="" alt="">
+      <div class="modal-content">
+        <span class="eyebrow" id="pfCat"></span>
+        <h2 id="pfTitle" style="font-size:1.85rem; margin-bottom:10px;"></h2>
+        <p id="pfDesc" style="color:var(--ink-muted); margin-bottom:20px;"></p>
+
+        <div class="admin-stats" id="pfMetrics" style="grid-template-columns: repeat(3, 1fr);"></div>
+        <h4 style="font-size:0.85rem; font-family:var(--font-mono); text-transform:uppercase; color:var(--ink-subtle); margin-bottom:8px;">Stack &amp; Deliverables</h4>
+        <div class="chip-row" id="pfStack"></div>
+
+        <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:20px;">
+          <button class="btn btn--primary" id="pfRequestSimilarBtn" type="button">Request Similar Build</button>
+          <button class="btn btn--outline" type="button" data-close-modal="portfolioModal">Close Preview</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHECKOUT MODAL -->
+  <div class="modal" id="checkoutModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="coTitle">
+    <div class="modal-card modal-card--sm">
+      <button class="modal-close" type="button" data-close-modal="checkoutModal" aria-label="Close">×</button>
+      <div class="modal-content" id="checkoutFormWrap">
+        <span class="eyebrow">Secure Checkout</span>
+        <h2 id="coTitle" style="font-size:1.6rem; margin-bottom:6px;">Complete your order</h2>
+        <p style="font-size:0.86rem; color:var(--ink-muted); margin-bottom:20px;">Connected to real backend routes for <strong>M-Pesa Daraja</strong>, <strong>Paystack</strong>, and <strong>Stripe</strong>. Runs in public sandbox simulation mode automatically until you add your live/test keys.</p>
+
+        <form id="checkoutForm" novalidate>
+          <div class="field">
+            <label for="coName">Full Name *</label>
+            <input id="coName" type="text" required placeholder="Your full name">
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="coEmail">Receipt Email *</label>
+              <input id="coEmail" type="email" required placeholder="you@domain.com">
+            </div>
+            <div class="field">
+              <label for="coPhone">Phone (M-Pesa STK Push)</label>
+              <input id="coPhone" type="tel" placeholder="254708374149" value="254708374149">
+            </div>
+          </div>
+
+          <label style="display:block; font-size:0.85rem; font-weight:600; margin-bottom:8px;">Payment Method</label>
+          <div class="pay-methods" id="payMethods" style="grid-template-columns: repeat(2, 1fr);">
+            <button type="button" class="pay-method active" data-method="M-Pesa STK Push">M-Pesa Express (Daraja)</button>
+            <button type="button" class="pay-method" data-method="Paystack">Paystack (KES / Card)</button>
+            <button type="button" class="pay-method" data-method="Card (Stripe)">Stripe Card / Apple Pay</button>
+            <button type="button" class="pay-method" data-method="Bank Invoice">Bank Invoice</button>
+          </div>
+
+          <div style="padding:14px; border-radius:var(--radius-sm); background:var(--surface-subtle); border:1px solid var(--border); margin-bottom:18px; font-size:0.88rem; display:flex; justify-content:space-between;">
+            <span>Total Due Now</span>
+            <strong class="mono" id="checkoutTotal">$0.00</strong>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--lg btn--block" id="placeOrderBtn">Place Demo Order &amp; Generate Receipt</button>
+        </form>
+      </div>
+
+      <div class="modal-content" id="checkoutSuccessWrap" style="display:none; text-align:center;">
+        <div style="width:56px; height:56px; border-radius:50%; background:var(--success-soft); color:var(--success); display:inline-flex; align-items:center; justify-content:center; font-size:1.6rem; margin-bottom:14px;">✓</div>
+        <h2 style="font-size:1.65rem; margin-bottom:8px;">Order Confirmed!</h2>
+        <p style="color:var(--ink-muted); margin-bottom:18px;" id="receiptSummary"></p>
+        <div id="receiptBox" style="text-align:left; background:var(--surface-subtle); border:1px solid var(--border); border-radius:var(--radius-md); padding:16px; margin-bottom:20px; font-size:0.86rem;"></div>
+        <div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap;">
+          <button class="btn btn--primary" id="downloadReceiptBtn" type="button">Download Invoice (.html)</button>
+          <button class="btn btn--outline" type="button" data-close-modal="checkoutModal">Back to Site</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OWNER ADMIN CONSOLE MODAL -->
+  <div class="modal" id="adminModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
+    <div class="modal-card modal-card--xl">
+      <button class="modal-close" type="button" data-close-modal="adminModal" aria-label="Close">×</button>
+      <div class="modal-content">
+        <span class="eyebrow">Owner Console</span>
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:18px;">
+          <h2 id="adminTitle" style="font-size:1.65rem;">Live Store Orders &amp; Inquiries</h2>
+          <div style="display:flex; gap:8px;">
+            <button class="btn btn--outline btn--sm" id="exportCsvBtn" type="button">Export Orders CSV</button>
+            <button class="btn btn--outline btn--sm" id="refreshAdminBtn" type="button">Refresh</button>
+          </div>
+        </div>
+        <div class="admin-stats" id="adminStats"></div>
+
+        <h4 style="margin-bottom:10px;">Recent Orders</h4>
+        <div class="table-wrap" style="margin-bottom:22px;">
+          <table>
+            <thead><tr><th>Order ID</th><th>Customer</th><th>Method</th><th>Total</th><th>Date</th></tr></thead>
+            <tbody id="adminOrdersBody"></tbody>
+          </table>
+        </div>
+
+        <h4 style="margin-bottom:10px;">Recent Inquiries</h4>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Ticket</th><th>Name</th><th>Email</th><th>Service</th><th>Budget</th></tr></thead>
+            <tbody id="adminInquiriesBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FULLSCREEN LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image Lightbox">
+    <button class="modal-close" id="closeLightboxBtn" type="button" aria-label="Close Lightbox" style="background:rgba(255,255,255,0.12); color:#fff; border-color:rgba(255,255,255,0.2);">×</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" type="button" aria-label="Previous Image">‹</button>
+    <div class="lightbox-img-wrap">
+      <img id="lightboxImg" src="" alt="">
+    </div>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="Next Image">›</button>
+    <div class="lightbox-meta">
+      <strong id="lightboxTitle"></strong>
+      <span id="lightboxCaption"></span>
+    </div>
+  </div>
+
+  <!-- TOAST CONTAINER -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

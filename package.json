@@ -1,0 +1,22 @@
+{
+  "name": "mywebsite-studio",
+  "version": "1.0.0",
+  "description": "Full-stack editorial digital agency & template storefront ready to customize, run, and sell live.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "website",
+    "ecommerce",
+    "agency",
+    "portfolio",
+    "storefront",
+    "templates"
+  ],
+  "license": "MIT"
+}
